@@ -70,3 +70,16 @@ footer{
     }
 
 }
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+.dark-mode nav {
+    background-color: #111;
+}
+
+.dark-mode .card {
+    background-color: #222;
+    color: white;
+}
