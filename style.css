@@ -1,0 +1,72 @@
+body{
+    font-family: Arial;
+    margin:0;
+}
+
+nav{
+    background:black;
+    color:white;
+    padding:15px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+.nav-link{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+}
+
+.active{
+    color:yellow;
+}
+
+.hidden{
+    display:none;
+}
+
+.hamburger{
+    display:none;
+    cursor:pointer;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    border:1px solid gray;
+    padding:15px;
+}
+
+.dark{
+    background:black;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    .hamburger{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+    }
+
+    #navMenu.show{
+        display:block;
+    }
+
+}

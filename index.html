@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Assignment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>My Activities</h2>
+
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <ul id="navMenu">
+            <li><a href="#" class="nav-link active">Home</a></li>
+            <li><a href="#" class="nav-link">About</a></li>
+
+            <!-- Dropdown -->
+            <li>
+                <button id="dropdownBtn">Services ▼</button>
+                <ul id="dropdownMenu" class="hidden">
+                    <li>Travel</li>
+                    <li>Food</li>
+                    <li>Adventure</li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Text Manipulation -->
+        <section>
+            <p id="myParagraph">
+                Welcome to my interactive page.
+            </p>
+
+            <button id="changeTextBtn">
+                Change Text
+            </button>
+
+            <button id="themeBtn">
+                Dark Mode
+            </button>
+        </section>
+
+        <!-- Input -->
+        <section>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button id="showBtn">Show</button>
+
+            <h3 id="displayName"></h3>
+        </section>
+
+        <!-- Dynamic List -->
+        <section>
+            <input type="text" id="itemInput" placeholder="Add item">
+            <button id="addItemBtn">Add Item</button>
+
+            <br><br>
+
+            <input type="text" id="searchInput" placeholder="Search items">
+
+            <ul id="itemList"></ul>
+        </section>
+
+        <!-- Cards -->
+        <section class="cards">
+
+            <div class="card">
+                <h3>Visit Kigali</h3>
+                <p>Explore the city.</p>
+                <button class="activityBtn">Visit Kigali</button>
+            </div>
+
+            <div class="card">
+                <h3>Eat Pizza</h3>
+                <p>Enjoy delicious food.</p>
+                <button class="activityBtn">Eat Pizza</button>
+            </div>
+
+            <div class="card">
+                <h3>Hiking</h3>
+                <p>Enjoy nature.</p>
+                <button class="activityBtn">Hiking</button>
+            </div>
+
+            <div class="card">
+                <h3>Swimming</h3>
+                <p>Relax and have fun.</p>
+                <button class="activityBtn">Swimming</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>DOM Project 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
