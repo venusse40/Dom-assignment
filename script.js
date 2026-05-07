@@ -213,3 +213,4 @@ activityBtns.forEach(btn => {
     });
 
 });
+<script src="./script.js"></script>
