@@ -193,3 +193,23 @@ searchInput.addEventListener("keyup", function () {
     });
 
 });
+let activityBtns = document.querySelectorAll(".activityBtn");
+
+activityBtns.forEach(btn => {
+
+    btn.addEventListener("click", function () {
+
+        let activity = this.parentElement.querySelector("h3").textContent;
+
+        let li = document.createElement("li");
+        li.textContent = activity;
+
+        li.addEventListener("click", function () {
+            li.remove();
+        });
+
+        itemList.appendChild(li);
+
+    });
+
+});
