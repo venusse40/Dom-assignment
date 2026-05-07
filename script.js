@@ -150,3 +150,25 @@ let themeBtn = document.getElementById("themeBtn");
 themeBtn.addEventListener("click", function () {
     document.body.classList.toggle("dark-mode");
 });
+let addItemBtn = document.getElementById("addItemBtn");
+let itemInput = document.getElementById("itemInput");
+let itemList = document.getElementById("itemList");
+
+addItemBtn.addEventListener("click", function () {
+
+    let value = itemInput.value;
+
+    if (value === "") return;
+
+    let li = document.createElement("li");
+    li.textContent = value;
+
+    // REMOVE item when clicked
+    li.addEventListener("click", function () {
+        li.remove();
+    });
+
+    itemList.appendChild(li);
+
+    itemInput.value = "";
+});
