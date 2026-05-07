@@ -172,3 +172,24 @@ addItemBtn.addEventListener("click", function () {
 
     itemInput.value = "";
 });
+let searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", function () {
+
+    let searchValue = this.value.toLowerCase();
+
+    let items = itemList.getElementsByTagName("li");
+
+    Array.from(items).forEach(function (item) {
+
+        let text = item.textContent.toLowerCase();
+
+        if (text.includes(searchValue)) {
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+
+    });
+
+});
